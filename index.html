@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XYZ Chess: A New Dimension</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/"
+  }
+}
+</script>
+<style>
+  @keyframes fadeInSlideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-board-in {
+    animation: fadeInSlideUp 0.6s ease-out forwards;
+    opacity: 0;
+  }
+  .animation-delay-100 { animation-delay: 100ms; }
+  .animation-delay-200 { animation-delay: 200ms; }
+
+  @keyframes pulse-glow-cyan {
+    0%, 100% { box-shadow: 0 0 5px 1px rgba(34, 211, 238, 0.4); }
+    50% { box-shadow: 0 0 15px 3px rgba(34, 211, 238, 0.7); }
+  }
+  .animate-pulse-glow-cyan {
+      animation: pulse-glow-cyan 2s infinite ease-in-out;
+      border-radius: 2px;
+  }
+  
+  @keyframes land-piece {
+    from { transform: scale(0.5); opacity: 0.5; }
+    to { transform: scale(1); opacity: 1; }
+  }
+  .animate-land {
+    animation: land-piece 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  }
+  
+  /* Custom styles for range slider */
+  input[type=range] {
+    -webkit-appearance: none;
+    background: transparent;
+    width: 100%;
+  }
+  input[type=range]:focus {
+    outline: none;
+  }
+  input[type=range]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 4px;
+    cursor: pointer;
+    background: #4A5568; /* gray-700 */
+    border-radius: 5px;
+  }
+  input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background: #22D3EE; /* cyan-400 */
+    cursor: pointer;
+    margin-top: -6px;
+    box-shadow: 0 0 5px #22D3EE;
+    transition: background .2s;
+  }
+   input[type=range]::-webkit-slider-thumb:hover {
+      background: #67E8F9;
+   }
+  input[type=range]::-moz-range-track {
+    width: 100%;
+    height: 4px;
+    cursor: pointer;
+    background: #4A5568;
+    border-radius: 5px;
+  }
+  input[type=range]::-moz-range-thumb {
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background: #22D3EE;
+    cursor: pointer;
+    box-shadow: 0 0 5px #22D3EE;
+  }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-gray-900 text-white">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

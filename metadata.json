@@ -1,0 +1,5 @@
+{
+  "name": "XYZ Chess: A New Dimension",
+  "description": "A captivating three-dimensional chess game played on three stacked 8x8 boards. Challenge your strategic thinking by moving pieces not just horizontally and diagonally, but also vertically between levels. This application features a sleek, futuristic interface for a modern chess experience.",
+  "requestFramePermissions": []
+}
