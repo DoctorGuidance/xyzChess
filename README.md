@@ -29,33 +29,62 @@ This application is built as a sophisticated single-page application using React
 
 ## Getting Started
 
-To run this project locally, you just need a web server to serve the `index.html` file.
+To run this project locally, you just need a web server to serve the `index.html` file. Below are instructions for different operating systems.
 
 ### Prerequisites
 
 - A modern web browser.
-- A local web server.
+- Depending on the method you choose below, you might need [Node.js](https://nodejs.org/) or [Python](https://www.python.org/) installed.
 
 ### Running the Application
 
-1.  **Clone the repository (or download the files):**
-    ```bash
-    git clone https://github.com/DoctorGuidance/xyzChess
-    cd xyz-chess
-    ```
+First, clone the repository (or download and unzip the files):
+```bash
+git clone https://github.com/DoctorGuidance/xyzChess
+cd xyz-chess
+```
+
+Then, choose one of the methods below to start a local server.
+
+#### Method 1: Using Node.js (Recommended for all OS)
+
+This is the most reliable method and works on Windows, macOS, and Linux.
+
+1.  **Install Node.js:** If you don't have it, download and install it from [nodejs.org](https://nodejs.org/). This will also install `npm`.
 
 2.  **Serve the project:**
-    You can use any simple static file server. A popular and easy option is `serve`.
+    A popular and easy option is `serve`. From inside the project directory, run:
     ```bash
-    # If you don't have serve, install it globally
+    # If you don't have serve, install it globally first
     npm install -g serve
 
-    # Run the server from the project's root directory
+    # Run the server
     serve .
     ```
 
 3.  **Open in browser:**
     Open your web browser and navigate to the local address provided by the server (e.g., `http://localhost:3000`).
+
+#### Method 2: Using Python (Simple Alternative)
+
+If you have Python installed, you can use its built-in web server. This is a quick way to get started without installing anything extra.
+
+**On Windows:**
+1. Open Command Prompt or PowerShell in the project directory.
+2. Run the following command (for Python 3):
+   ```bash
+   py -m http.server
+   ```
+3. Open your browser to `http://localhost:8000`.
+
+**On Ubuntu / macOS / Other Linux:**
+1. Open your terminal in the project directory.
+2. Run the following command (for Python 3):
+   ```bash
+   python3 -m http.server
+   ```
+3. Open your browser to `http://localhost:8000`.
+
 
 ---
 
